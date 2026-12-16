@@ -2,7 +2,7 @@
 
 Um automatizador em Python para buscar, traduzir e gerar proxies de cartas de Magic: The Gathering, focado na localização para PT-BR.
 
-> **Status:** Work in Progress (Em desenvolvimento)
+> **Status:** Desenvolvimento encerrado
 
 ## Funcionalidades
 * Busca de dados via Scryfall (usando `scrypull.py`).
